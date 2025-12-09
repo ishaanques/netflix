@@ -150,7 +150,7 @@
                         <p>Live events are included with any Netflix plan and contain ads.</p>
                     </div>
 
-                    {{-- Next Button --}}
+                    {{-- Next Button--}}
                     <div class="flex justify-center">
                         <button type="submit" class="bg-red-600 w-2xl text-white px-20 py-2.5 rounded text-base font-bold hover:bg-red-700 transition">
                             Next
